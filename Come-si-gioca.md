@@ -1,6 +1,6 @@
 # Come si gioca
 
-Prima di iniziare il server deve essere acceso: dal [PC](Installazione-sul-PC) o dall'[app Android](App-Android).
+Prima di iniziare il server deve essere acceso: dall'[app Android](App-Android) o dal [PC](Installazione-sul-PC).
 
 ## 1. Scegli il gioco dalla console
 

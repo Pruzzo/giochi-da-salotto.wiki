@@ -1,8 +1,8 @@
 **[Giochi da salotto](Home)**
 
 - [Come funziona](Come-funziona)
-- [Installazione sul PC](Installazione-sul-PC)
 - [App Android](App-Android)
+- [Installazione sul PC](Installazione-sul-PC)
 - [Come si gioca](Come-si-gioca)
   - [Nomi, cose e città](Come-si-gioca#nomi-cose-e-città)
   - [Codice segreto](Come-si-gioca#codice-segreto)
