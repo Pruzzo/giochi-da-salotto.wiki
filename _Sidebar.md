@@ -8,5 +8,8 @@
   - [Codice segreto](Come-si-gioca#codice-segreto)
   - [L'impiccato](Come-si-gioca#limpiccato)
   - [Anagrammi](Come-si-gioca#anagrammi)
+- [Giochi a squadre](Giochi-a-squadre)
+  - [Labirinto al buio](Giochi-a-squadre#labirinto-al-buio)
+  - [Disinnesca la bomba](Giochi-a-squadre#disinnesca-la-bomba)
 - [Risoluzione dei problemi](Risoluzione-dei-problemi)
 - [Sviluppo](Sviluppo)
