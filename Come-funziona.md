@@ -36,8 +36,8 @@ Il server si fa trovare nella rete con il nome **`game.local`**, senza configura
 PC e iPhone di solito riconoscono il nome, alcuni telefoni Android e smart TV no. Il **QR code funziona su tutti i telefoni**, anche quelli che non riconoscono `game.local`: per questo è il modo consigliato per entrare. Se il nome non si apre, vedi [Risoluzione dei problemi](Risoluzione-dei-problemi#il-nome-gamelocal-non-si-apre).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/main/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/main/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
 </p>
 
 Finché nessun gioco è acceso, TV e telefoni mostrano una pagina d'attesa con il QR code. Quando dalla console accendi un gioco, tutte le pagine passano da sole al gioco: non serve ricaricare nulla.
@@ -47,7 +47,7 @@ Finché nessun gioco è acceso, TV e telefoni mostrano una pagina d'attesa con i
 Entrando dal telefono si sceglie un ruolo:
 
 - **Giocatore**: gioca e basta.
-- **Amministratore**: gioca anche lui, e in più sceglie le impostazioni (tempo, categorie, difficoltà), avvia i turni e, in *Nomi, cose e città*, conferma i punti. Ne serve uno per partita; se esce, un altro può prenderne il posto.
+- **Master**: gioca anche lui, e in più sceglie le impostazioni (tempo, categorie, difficoltà), avvia i turni e, in *Nomi, cose e città*, conferma i punti. Ne serve uno per partita; se esce, un altro può prenderne il posto.
 - **TV**: trasforma quello schermo nella TV del gioco. Utile se la TV non può aprire un indirizzo a mano ma ha una fotocamera, o per usare un tablet come schermo comune.
 
 ## Cosa succede se…
@@ -57,7 +57,7 @@ Entrando dal telefono si sceglie un ruolo:
 - **Il server si riavvia**: la partita riparte da zero (tutto è in memoria), e i telefoni chiedono di rientrare col nome.
 - **Arriva qualcuno a partita iniziata**: può entrare dal QR code in qualsiasi momento.
 - **Un giocatore cambia telefono** (batteria scarica…): rientra dal nuovo telefono con lo stesso nome e ritrova i suoi punti.
-- **L'amministratore se ne va**: un altro giocatore tocca *Diventa amministratore* e prende il suo posto.
+- **Il master se ne va**: un altro giocatore tocca *Diventa master* e prende il suo posto.
 
 ## Cosa serve in rete
 

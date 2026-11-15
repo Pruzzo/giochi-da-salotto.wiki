@@ -3,8 +3,8 @@
 Una console di giochi per serate in compagnia: la **TV** è il tavolo comune che tutti guardano, ogni **telefono** è il foglietto privato su cui si gioca. Funziona con un'**app Android** oppure con un **server su PC**. Installa qualcosa solo chi fa da server: tutti gli altri inquadrano un QR code e giocano, senza app e senza account.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/main/docs/img/ncc-tv-correzione.png" width="560" alt="La TV mostra le parole di tutti durante la correzione">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/main/docs/img/ncc-telefono-scrittura.png" width="190" alt="Il telefono di un giocatore mentre scrive le parole">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/ncc-tv-correzione.png" width="560" alt="La TV mostra le parole di tutti durante la correzione">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/ncc-telefono-scrittura.png" width="190" alt="Il telefono di un giocatore mentre scrive le parole">
 </p>
 
 ## Chi deve installare cosa
@@ -21,11 +21,12 @@ Si può usare in **due modi**: con l'**app Android** oppure con un **server su P
 
 | Gioco | In breve |
 | --- | --- |
-| **Nomi, cose e città** | La ruota sceglie la lettera, tutti scrivono 5 parole a tempo, l'amministratore corregge sulla TV. |
+| **Nomi, cose e città** | La ruota sceglie la lettera, tutti scrivono 5 parole a tempo, il master corregge sulla TV. |
 | **Codice segreto** | Lo schermo nasconde 4 pastelli; ognuno prova a indovinarli dal telefono con l'aiuto dei pallini. |
 | **L'impiccato** | Ognuno indovina la stessa parola sul suo telefono, la TV mostra l'omino di tutti. |
 | **Anagrammi** | 8 lettere estratte, più parole possibile in tempo; vale doppio quella trovata solo da te. |
-| **Labirinto al buio** | A squadre di due: uno muove l'omino al buio guardando la TV, l'altro ha la mappa, che ogni tanto si gira. |
+| **Piacere!** | Una fila di persone si presenta sulla TV, poi tornano sul telefono con altri vestiti: chi è? Ogni errore costa 5 secondi. |
+| **Labirinto al buio** | A squadre di due: uno muove l'omino al buio con la torcia sul telefono, l'altro ha la mappa, che ogni tanto si capovolge. |
 | **Disinnesca la bomba** | A squadre di due: uno ha la bomba sul telefono, l'altro il manuale per smontarla. |
 
 Fino a 12 giocatori per partita. Regole complete in [Come si gioca](Come-si-gioca). I giochi a squadre vogliono un numero pari di giocatori: regole in [Giochi a squadre](Giochi-a-squadre).
