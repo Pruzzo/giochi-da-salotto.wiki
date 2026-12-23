@@ -5,8 +5,8 @@
 Ognuno per sé, su una strada che esiste davvero: una salita di Genova, o un colle delle Alpi, ricostruita in 3D con le sue curve, i tornanti, i palazzi, le gallerie e i ponti. Si guida dal telefono e conta solo il tempo.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-guida.png" width="230" alt="Il telefono durante la salita: l'auto da dietro, la strada tra i palazzi di Genova, tempo e km/h in alto">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-tv-gara.png" width="560" alt="La TV durante la salita: la mappa della strada con un pallino per giocatore e quanta strada ha fatto ognuno">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-guida.png" width="230" alt="Il telefono durante la salita: l'auto da dietro, la strada tra i palazzi di Genova, tempo e km/h in alto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-tv-gara.png" width="560" alt="La TV durante la salita: la mappa della strada con un pallino per giocatore e quanta strada ha fatto ognuno">
 </p>
 
 ## In breve
@@ -31,34 +31,34 @@ Ognuno per sé, su una strada che esiste davvero: una salita di Genova, o un col
    La strada vale per tutta la partita: per cambiarla si fa una partita nuova. Mentre si aspetta, ogni telefono prepara la strada: quando c'è scritto *Strada pronta*, è pronto.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con le cinque strade">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-tv-sala.png" width="560" alt="La TV in sala d'attesa con la strada scelta e il QR code">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con le cinque strade">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-tv-sala.png" width="560" alt="La TV in sala d'attesa con la strada scelta e il QR code">
    </p>
 
 2. Ognuno sceglie in sala d'attesa **come guida**, **l'auto** e **la visuale** (vedi sotto). Il telefono se lo ricorda.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-sala-auto.png" width="230" alt="Le scelte di ognuno in sala d'attesa: comandi, auto e visuale">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-sala-auto.png" width="230" alt="Le scelte di ognuno in sala d'attesa: comandi, auto e visuale">
    </p>
 
 3. Il master tocca **Fai partire il giro**. Sulla TV compare la mappa della strada, sul telefono l'auto alla partenza, sotto il portale a scacchi. Conto alla rovescia **3, 2, 1**, e si parte tutti insieme. Chi tiene il gas durante il conto alla rovescia parte al via.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-partenza.png" width="230" alt="Il telefono alla partenza, sotto il portale a scacchi">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-partenza.png" width="230" alt="Il telefono alla partenza, sotto il portale a scacchi">
    </p>
 
 4. L'auto non è chiusa sulla strada: i limiti sono palazzi, muri, guardrail, marciapiedi e cordoli bianchi e rossi, e i portali a strisce segnano il percorso. Chi finisce fuori tocca **↺** in alto a destra e torna in strada. In salita si perde velocità, in discesa se ne prende, e nei tornanti bisogna frenare prima.
 5. Chi passa sotto il portale d'arrivo vede il suo tempo. Il tempo massimo è 8 minuti. Chi è arrivato, se è il master, può **fermare il tempo per tutti**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-arrivo.png" width="230" alt="Il telefono all'arrivo: Arrivato! con il tempo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-arrivo.png" width="230" alt="Il telefono all'arrivo: Arrivato! con il tempo">
    </p>
 
 6. A fine giro la TV mostra il tempo di ognuno e la classifica dei **tempi migliori**. Poi il master tocca **Un altro giro**, sulla stessa strada, oppure **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-tv-fine-giro.png" width="560" alt="La TV a fine giro: tempo di questo giro e tempo migliore di ognuno">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-fine-giro.png" width="230" alt="Il telefono a fine giro: il proprio tempo, la posizione e i tempi migliori">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-tv-fine-giro.png" width="560" alt="La TV a fine giro: tempo di questo giro e tempo migliore di ognuno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-fine-giro.png" width="230" alt="Il telefono a fine giro: il proprio tempo, la posizione e i tempi migliori">
    </p>
 
 ## Come si guida
@@ -80,7 +80,7 @@ Tenendo il freno da fermi si va in retromarcia.
 Se un'auto non si carica, si guida con una più semplice disegnata dal gioco.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/crono-telefono-guida-polo.png" width="230" alt="La Polo GTI sulla stessa strada">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/crono-telefono-guida-polo.png" width="230" alt="La Polo GTI sulla stessa strada">
 </p>
 
 **La visuale**, sotto *La visuale*: **da dietro**, con l'auto davanti a te, o **dal cruscotto**, al posto di guida col volante che gira. La Trueno non ha l'interno: dal cruscotto si guarda dal cofano.

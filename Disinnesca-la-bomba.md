@@ -3,8 +3,8 @@
 A squadre di due. Uno ha la bomba in mano e non sa come si smonta, l'altro ha il manuale e non vede la bomba. Si salva solo chi si spiega bene.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-artificiere.png" width="230" alt="Il telefono dell'artificiere: i moduli in alto, il numero di serie e il modulo aperto">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-esperto-manuale.png" width="230" alt="Il telefono dell'esperto: la pagina del manuale per il modulo che l'artificiere ha davanti">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-artificiere.png" width="230" alt="Il telefono dell'artificiere: i moduli in alto, il numero di serie e il modulo aperto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-esperto-manuale.png" width="230" alt="Il telefono dell'esperto: la pagina del manuale per il modulo che l'artificiere ha davanti">
 </p>
 
 È ispirato ai giochi di bombe da disinnescare in coppia, ma in versione corta e in italiano: un'etichetta sola, trenta tipi di modulo con regole di poche righe, e molti giocano su cose italiane (la bandiera, la smorfia, la moka, la briscola, la carbonara). Moduli e manuale sono nostri.
@@ -23,37 +23,37 @@ A squadre di due. Uno ha la bomba in mano e non sa come si smonta, l'altro ha il
 1. **Prima di ogni turno** il master sceglie quanti moduli ha la bomba (3, 4 o 5) e quanto tempo c'è (3, 4, 5 o 6 minuti).
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-sala-admin.png" width="230" alt="Il telefono del master in sala d'attesa">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-sala-admin.png" width="230" alt="Il telefono del master in sala d'attesa">
    </p>
 
 2. Si formano le squadre, ognuna dà un nome e sceglie chi fa l'artificiere e chi l'esperto. Il master tocca **Via!** e tutte le squadre partono insieme, ognuna con la sua bomba.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-ruoli.png" width="230" alt="La scelta del ruolo: l'artificiere è già preso, resta l'esperto">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-tv-ruoli.png" width="560" alt="La TV con le squadre, i nomi e i ruoli">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-ruoli.png" width="230" alt="La scelta del ruolo: l'artificiere è già preso, resta l'esperto">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-tv-ruoli.png" width="560" alt="La TV con le squadre, i nomi e i ruoli">
    </p>
 
 3. L'artificiere apre un modulo toccando il suo quadratino in alto e lo descrive: cosa c'è disegnato, che colori, che numeri. L'esperto riconosce il disegno nell'indice del manuale, apre la pagina e fa domande, spesso sul **numero di serie**, che solo l'artificiere vede. Poi gli dice cosa toccare.
 4. Quando un modulo è risolto la sua lucina diventa verde e si passa al **Prossimo modulo**. I moduli si risolvono in qualunque ordine.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-risolto.png" width="230" alt="Un modulo risolto: la lucina verde e il tasto Prossimo modulo">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-modulo-2.png" width="230" alt="Il modulo dopo, con una crocetta rossa sull'etichetta per l'errore">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-risolto.png" width="230" alt="Un modulo risolto: la lucina verde e il tasto Prossimo modulo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-modulo-2.png" width="230" alt="Il modulo dopo, con una crocetta rossa sull'etichetta per l'errore">
    </p>
 
 5. Ogni mossa sbagliata è un **errore**: il telefono dell'artificiere vibra e lampeggia di rosso, e sull'etichetta e sulla TV compare una crocetta. Nei moduli a più passi, dopo un errore il passo ricomincia con valori nuovi.
 6. La bomba è **disinnescata** quando tutte le lucine sono verdi. Scoppia al **terzo errore** o allo scadere del tempo.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-disinnescata.png" width="230" alt="Il telefono dell'artificiere: Disinnescata! con il tempo d'anticipo">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-tv-disinnescata.png" width="560" alt="La TV con il timbro Disinnescata! sulla squadra che ce l'ha fatta">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-disinnescata.png" width="230" alt="Il telefono dell'artificiere: Disinnescata! con il tempo d'anticipo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-tv-disinnescata.png" width="560" alt="La TV con il timbro Disinnescata! sulla squadra che ce l'ha fatta">
    </p>
 
 7. Il turno finisce quando tutte le squadre hanno disinnescato o sono scoppiate, quando scade il tempo, o quando il master lo ferma. La TV mostra com'è andata a ogni squadra e i punti. Poi il master sceglie **Nuovo turno**, con i ruoli scambiati e una bomba nuova, oppure **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-tv-fine-turno.png" width="560" alt="La TV a fine turno: una squadra ha disinnescato, l'altra è scoppiata">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-esplosa.png" width="230" alt="Il telefono della squadra scoppiata: Questa volta no">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-tv-fine-turno.png" width="560" alt="La TV a fine turno: una squadra ha disinnescato, l'altra è scoppiata">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-esplosa.png" width="230" alt="Il telefono della squadra scoppiata: Questa volta no">
    </p>
 
 ## Come funziona: chi vede cosa
@@ -65,8 +65,8 @@ A squadre di due. Uno ha la bomba in mano e non sa come si smonta, l'altro ha il
 | **TV** | Il tempo, uguale per tutti, e per ogni squadra gli errori e quanti moduli sono risolti. Mai la bomba né il manuale. | |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-telefono-esperto.png" width="230" alt="L'indice del manuale sul telefono dell'esperto">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/bomba-tv-gioco-2.png" width="560" alt="La TV durante il turno: errori e moduli risolti di ogni squadra">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-telefono-esperto.png" width="230" alt="L'indice del manuale sul telefono dell'esperto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/bomba-tv-gioco-2.png" width="560" alt="La TV durante il turno: errori e moduli risolti di ogni squadra">
 </p>
 
 **La bomba**

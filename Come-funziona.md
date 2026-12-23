@@ -36,8 +36,8 @@ Il server si fa trovare nella rete con il nome **`game.local`**, senza configura
 PC e iPhone di solito riconoscono il nome, alcuni telefoni Android e smart TV no. Il **QR code funziona su tutti i telefoni**, anche quelli che non riconoscono `game.local`: per questo è il modo consigliato per entrare. Se il nome non si apre, vedi [Risoluzione dei problemi](Risoluzione-dei-problemi#il-nome-gamelocal-non-si-apre).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
 </p>
 
 Finché nessun gioco è acceso, TV e telefoni mostrano una pagina d'attesa con il QR code. Quando dalla console accendi un gioco, tutte le pagine passano da sole al gioco: non serve ricaricare nulla.
@@ -54,6 +54,7 @@ Entrando dal telefono si sceglie un ruolo:
 
 - **Un telefono va in standby o perde il Wi-Fi**: quando si riaccende ritrova posto, parole e punti. Il telefono ricorda chi sei finché non tocchi *Esci*.
 - **Si cambia gioco dalla console**: la partita in corso si cancella e tutti passano al nuovo gioco, dove rientrano con il nome.
+- **Non sapete cosa scegliere**: con [Scegliete insieme](Come-si-gioca#oppure-scegliete-insieme) ognuno vota dal suo telefono e si passa al gioco più votato.
 - **Il server si riavvia**: la partita riparte da zero (tutto è in memoria), e i telefoni chiedono di rientrare col nome.
 - **Arriva qualcuno a partita iniziata**: può entrare dal QR code in qualsiasi momento.
 - **Un giocatore cambia telefono** (batteria scarica…): rientra dal nuovo telefono con lo stesso nome e ritrova i suoi punti.

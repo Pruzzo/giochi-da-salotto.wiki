@@ -68,11 +68,11 @@ La prima volta il sistema può chiedere il permesso di rete:
 
 1. Apri l'indirizzo della **console** dal browser del PC o da un telefono tocca il gioco che vuoi e conferma con **Gioca a…**.
 
-   <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/console-pc.png" width="560" alt="La console nel browser del PC">
+   <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/console-pc.png" width="560" alt="La console nel browser del PC">
 
 2. Sulla **TV** apri l'indirizzo che finisce con `/tv`. Compare la copertina del gioco con il QR code:
 
-   <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/ncc-tv-copertina.png" width="560" alt="La copertina sulla TV con il QR code per entrare">
+   <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-copertina.png" width="560" alt="La copertina sulla TV con il QR code per entrare">
 
    Per avere lo schermo intero tocca l'icona in basso a sinistra.
 

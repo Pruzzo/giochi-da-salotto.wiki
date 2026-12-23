@@ -5,8 +5,8 @@
 A squadre di due. Una squadra, un'auto, colline inventate piene di bivi, e la nebbia. Il pilota vede il bivio solo quando ci arriva e non sa da che parte andare. Lo sa il navigatore, che non ha la mappa ma le indicazioni, e glielo dice in tempo.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-pilota.png" width="230" alt="Il telefono del pilota: la strada tra le colline nella nebbia, sotto il portale di partenza">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-navigatore.png" width="230" alt="Il telefono del navigatore: il prossimo bivio disegnato dall'alto, da che parte andare, quanti metri mancano e i bivi dopo">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-pilota.png" width="230" alt="Il telefono del pilota: la strada tra le colline nella nebbia, sotto il portale di partenza">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-navigatore.png" width="230" alt="Il telefono del navigatore: il prossimo bivio disegnato dall'alto, da che parte andare, quanti metri mancano e i bivi dopo">
 </p>
 
 ## In breve
@@ -26,35 +26,35 @@ A squadre di due. Una squadra, un'auto, colline inventate piene di bivi, e la ne
    Nelle istruzioni del turno ognuno sceglie, per quando guiderà, il modo di guidare, l'auto e la visuale, come in Cronoscalata. Intanto il percorso si prepara sul telefono di chi guida in quel turno; quando c'è scritto *Percorso pronto*, è pronto.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-ruoli-admin.png" width="230" alt="Il telefono del master con il nome della squadra, i ruoli e il tasto Via!">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-tv-ruoli.png" width="560" alt="La TV con le squadre, i ruoli e le impostazioni del turno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-ruoli-admin.png" width="230" alt="Il telefono del master con il nome della squadra, i ruoli e il tasto Via!">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-tv-ruoli.png" width="560" alt="La TV con le squadre, i ruoli e le impostazioni del turno">
    </p>
 
 2. Il master tocca **Via!** e tutte le squadre partono insieme dopo il 3, 2, 1, ognuna con la sua auto sullo stesso percorso. Le auto non si vedono tra loro.
 3. Il navigatore legge il prossimo bivio: da che parte andare, quanti metri mancano, e sotto i tre bivi dopo. Lo dice al pilota un po' prima. Quando il bivio è vicino la scheda diventa nera.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-navigatore-2.png" width="230" alt="Il navigatore quando il bivio è vicino: la scheda diventa nera">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-navigatore-2.png" width="230" alt="Il navigatore quando il bivio è vicino: la scheda diventa nera">
    </p>
 
 4. Se il pilota imbocca una strada sbagliata, il suo schermo lampeggia di rosso e la scheda del navigatore diventa rossa e dice a quale bivio tornare. Il pilota fa inversione (tenendo il freno da fermo va in retromarcia) e torna al bivio. **↺** rimette l'auto in strada girata verso il bivio, ma la strada per tornare va fatta comunque.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-navigatore-sbagliato.png" width="230" alt="Il navigatore quando il pilota ha sbagliato strada: la scheda rossa dice a che bivio tornare">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-tv-gara-2.png" width="560" alt="La TV quando una squadra ha sbagliato strada: la sua scheda diventa rossa">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-navigatore-sbagliato.png" width="230" alt="Il navigatore quando il pilota ha sbagliato strada: la scheda rossa dice a che bivio tornare">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-tv-gara-2.png" width="560" alt="La TV quando una squadra ha sbagliato strada: la sua scheda diventa rossa">
    </p>
 
 5. Chi arriva vede il suo tempo. Il turno finisce quando tutte le squadre sono arrivate o quando scade il tempo, o quando il master lo ferma.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-arrivo.png" width="230" alt="Il telefono del pilota all'arrivo: Arrivati! con il tempo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-arrivo.png" width="230" alt="Il telefono del pilota all'arrivo: Arrivati! con il tempo">
    </p>
 
 6. A fine turno la TV mostra com'è andata a ogni squadra. Chi non è arrivato vede fino a dove era arrivato. Poi il master sceglie **Nuovo turno**, con i ruoli scambiati, oppure **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-tv-fine-turno.png" width="560" alt="La TV a fine turno: tempi, strade sbagliate e punti di ogni squadra">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-telefono-fine-turno-admin.png" width="230" alt="Il telefono del master a fine turno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-tv-fine-turno.png" width="560" alt="La TV a fine turno: tempi, strade sbagliate e punti di ogni squadra">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-telefono-fine-turno-admin.png" width="230" alt="Il telefono del master a fine turno">
    </p>
 
 ## Come funziona: chi vede cosa
@@ -66,7 +66,7 @@ A squadre di due. Una squadra, un'auto, colline inventate piene di bivi, e la ne
 | **TV** | Per ogni squadra: a che bivio è, quanta strada ha fatto, il tempo, la velocità e quante strade sbagliate ha preso. Mai la mappa: si vedrebbe dove girare. | |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/rally-tv-gara.png" width="560" alt="La TV durante il turno: per ogni squadra il bivio, la strada fatta, la velocità e le strade sbagliate">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/rally-tv-gara.png" width="560" alt="La TV durante il turno: per ogni squadra il bivio, la strada fatta, la velocità e le strade sbagliate">
 </p>
 
 **I percorsi**

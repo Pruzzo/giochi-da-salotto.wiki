@@ -38,11 +38,16 @@ test/               test di regole e piattaforma
 
 ## Aggiungere un gioco
 
-1. Crea una cartella in `games/` che esporta `{ id, title, tagline, description, meta, page, publicDir, start }`, aggiungila a `games/index.js` e disegna il suo pittogramma in `public/js/kit/art.js`. Per testi e aspetto segui la [Guida di stile](Guida-di-stile); la pagina del gioco apre con `<html lang="it" data-style="kraft">` e carica `/js/platform.js`, come le altre.
+1. Crea una cartella in `games/` che esporta `{ id, title, tagline, description, shelf, testa, page, publicDir, start }` (`shelf`: lo scaffale, `parole`, `memoria`, `volante` o `coppia`; `testa`: quanto impegna, 1 al volo, 2 serve attenzione, 3 teste fumanti; `min`: quanti giocatori servono, se più di uno), aggiungila a `games/index.js` e fai il suo disegno in `public/js/kit/art.js`. Per testi e aspetto segui la [Guida di stile](Guida-di-stile); la pagina del gioco apre con `<html lang="it" data-style="kraft">` e carica `/js/platform.js`, come le altre.
 2. `start(nsp, ctx)` riceve un namespace Socket.IO riservato e restituisce `{ status, destroy }`. Passa tutto `ctx` a `openRoom` (`{ joinUrl, onStatus, session, platform }`): con `session`, quando la fase diventa `'final'` chi ha più punti in `totals()` prende una vittoria della serata; con `platform`, il master può usare **Cambia gioco** (azione `switchGame`, in sala d'attesa e a fine partita). Nella sala d'attesa del telefono metti `switchGame(state, act)` di `/js/kit/ui.js`.
+   `blockedBy` in `server/platform.js` decide se un gioco si può giocare in tanti quanti siete: guarda `min` e, per lo scaffale `coppia`, il numero pari. Console e **Cambia gioco** spengono quelli che non si possono giocare, e il server rifiuta comunque il passaggio.
 3. La pagina del gioco deve avere `<meta name="platform-game" content="<id>">` e caricare `/js/platform.js`.
 
 La strada più corta è copiare `games/codice-segreto/`: le regole estendono `Table`, `start` chiama `openRoom` di `games/shared/room.js` con le azioni del gioco, e il client chiama `startClient` di `/js/kit/client.js` con le sue viste di telefono e TV.
+
+### Scegliete insieme
+
+`games/scelta/` è la votazione. Per la console è una stanza come i giochi (stesso `Table`, stesso `openRoom`), ma non sta in `games/index.js`: `server/index.js` la passa a `Platform` come `vote`, e `platform.view()` la dà a parte. Il master ci porta tutti con l'azione `voteGame`; alla fine la stanza chiama `platform.switchTo` e il client fa rientrare tutti, come per **Cambia gioco**.
 
 ### Giochi a squadre
 
@@ -86,9 +91,9 @@ Le persone sono disegnate dal codice, non da immagini, e ogni turno ne escono di
 
 ## Le strade di Cronoscalata
 
-- Le strade si costruiscono fuori dall'app, con gli script in `tools/tracciati/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.18.0/tools/tracciati/README.md)): da pochi punti GPS a un file JSON con terreno, strade, ponti, gallerie, palazzi, alberi e percorso. I dati sono di OpenStreetMap, le quote di TINITALY 10 m (INGV); dove ci sono i riquadri del rilievo LiDAR a 1 m del Ministero dell'Ambiente, scaricati a mano, l'altezza dei palazzi e gli alberi vengono da lì. Il percorso rispetta i sensi unici. Sui pendii ripidi la strada resta in piano con un muro a monte o un parapetto a valle (campo `walls`).
+- Le strade si costruiscono fuori dall'app, con gli script in `tools/tracciati/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.0/tools/tracciati/README.md)): da pochi punti GPS a un file JSON con terreno, strade, ponti, gallerie, palazzi, alberi e percorso. I dati sono di OpenStreetMap, le quote di TINITALY 10 m (INGV); dove ci sono i riquadri del rilievo LiDAR a 1 m del Ministero dell'Ambiente, scaricati a mano, l'altezza dei palazzi e gli alberi vengono da lì. Il percorso rispetta i sensi unici. Sui pendii ripidi la strada resta in piano con un muro a monte o un parapetto a valle (campo `walls`).
 - `genera.py` scrive il tracciato in `games/cronoscalata/public/tracciati/<id>.json` e aggiorna `indice.json`: nome, lunghezza, dislivello e una traccia semplificata per la mappa sulla TV. Il server legge solo l'indice; ogni telefono scarica il tracciato intero, circa 2 MB.
-- Il motore di partenza è quello con la fisica vera: Babylon.js con Havok, in `client-babylon/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.18.0/client-babylon/README.md)). Si compila con `npm run build` dentro `client-babylon/` e finisce in `games/cronoscalata/public/babylon/`, che va nel repository perché l'app funziona senza internet. Le auto (Trueno, Polo, Fiesta) sono modelli GLB in `client-babylon/public/auto/`; la Fiesta si prepara con `tools/auto/prepara_fiesta.py`, che stacca il volante e la ridipinge.
+- Il motore di partenza è quello con la fisica vera: Babylon.js con Havok, in `client-babylon/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.0/client-babylon/README.md)). Si compila con `npm run build` dentro `client-babylon/` e finisce in `games/cronoscalata/public/babylon/`, che va nel repository perché l'app funziona senza internet. Le auto (Trueno, Polo, Fiesta) sono modelli GLB in `client-babylon/public/auto/`; la Fiesta si prepara con `tools/auto/prepara_fiesta.py`, che stacca il volante e la ridipinge.
 - Il motore leggero, per i telefoni lenti, è quello di prima: `scena.js` costruisce la scena con Three.js 0.160, che sta in `public/vendor/` perché l'app funziona senza internet. Le texture sono disegnate su canvas. Il telefono costruisce solo quello che sta a 220-280 metri dal percorso; oltre c'è la nebbia.
 - `guida.js` è la fisica del motore leggero: una sala giochi, non una simulazione. L'auto resta nella carreggiata del percorso, la pendenza toglie o dà velocità, il passo di calcolo è di 20 ms anche se i fotogrammi sono pochi, così un telefono lento non va più piano.
 - `stage.js` sceglie il motore (Babylon, se il telefono non ha acceso *Motore leggero*; Rally a due usa sempre Babylon). La scena si prepara in sala d'attesa e resta viva tra un giro e l'altro: lo stesso canvas passa dalla pagina del conto alla rovescia a quella della guida. Anche i comandi sono comuni alle due pagine.
@@ -114,7 +119,7 @@ Mancano ancora:
 
 ## L'app Android
 
-In `android/`: un'app Java che contiene Node.js ([nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) 18) e fa girare `server/index.js` così com'è. Istruzioni di compilazione, firma e struttura in [`android/README.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.18.0/android/README.md).
+In `android/`: un'app Java che contiene Node.js ([nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) 18) e fa girare `server/index.js` così com'è. Istruzioni di compilazione, firma e struttura in [`android/README.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.0/android/README.md).
 
 In breve:
 
