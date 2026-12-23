@@ -3,8 +3,8 @@
 Ognuno per sé. Lo schermo estrae 8 lettere e tutti cercano, ognuno sul suo telefono, più parole possibile prima che scada il tempo. Le parole lunghe valgono di più, e quella che trovi solo tu vale doppio.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/anagrammi-telefono-gioco.png" width="230" alt="Il telefono con le tessere delle lettere e le parole trovate">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/anagrammi-tv-gioco.png" width="560" alt="La TV con le lettere estratte e quante parole ha trovato ognuno">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/anagrammi-telefono-gioco.png" width="230" alt="Il telefono con le tessere delle lettere e le parole trovate">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/anagrammi-tv-gioco.png" width="560" alt="La TV con le lettere estratte e quante parole ha trovato ognuno">
 </p>
 
 ## In breve
@@ -18,7 +18,7 @@ Ognuno per sé. Lo schermo estrae 8 lettere e tutti cercano, ognuno sul suo tele
 1. In sala d'attesa il master sceglie il tempo per turno: 1 minuto, 1 e mezzo, 2 o 3.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/anagrammi-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con il tempo per turno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/anagrammi-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con il tempo per turno">
    </p>
 
 2. Il master tocca **Fai estrarre le lettere**. Lo schermo estrae 8 lettere, prese da una parola comune e mescolate.
@@ -28,8 +28,8 @@ Ognuno per sé. Lo schermo estrae 8 lettere e tutti cercano, ognuno sul suo tele
 6. A fine turno la TV mostra la parola di partenza, le parole più lunghe di ognuno e quelle che nessuno ha trovato. Le parole trovate anche da altri sono evidenziate in giallo.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/anagrammi-tv-fine-turno.png" width="560" alt="La TV a fine turno: la parola di partenza, le parole di ognuno e i punti">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/anagrammi-telefono-fine-turno.png" width="230" alt="Il telefono a fine turno: le proprie parole con i punti">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/anagrammi-tv-fine-turno.png" width="560" alt="La TV a fine turno: la parola di partenza, le parole di ognuno e i punti">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/anagrammi-telefono-fine-turno.png" width="230" alt="Il telefono a fine turno: le proprie parole con i punti">
    </p>
 
 ## Come funziona: TV e telefoni
@@ -49,4 +49,4 @@ Una parola trovata **solo da te** vale doppio.
 
 ## Il dizionario
 
-Circa 63.000 parole con plurali, femminili e verbi coniugati, da *morph-it!* di Marco Baroni ed Eros Zanchetta (Università di Bologna), con licenza CC BY-SA 2.0 e LGPL. Fonti e istruzioni per rigenerarlo sono in [`games/anagrammi/data/README.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.0/games/anagrammi/data/README.md).
+Circa 63.000 parole con plurali, femminili e verbi coniugati, da *morph-it!* di Marco Baroni ed Eros Zanchetta (Università di Bologna), con licenza CC BY-SA 2.0 e LGPL. Fonti e istruzioni per rigenerarlo sono in [`games/anagrammi/data/README.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/games/anagrammi/data/README.md).

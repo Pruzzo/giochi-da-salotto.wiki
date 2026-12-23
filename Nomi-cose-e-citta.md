@@ -3,8 +3,8 @@
 Il gioco carta e penna di sempre. La ruota sulla TV sceglie una lettera, tutti scrivono una parola per categoria sul proprio telefono, a tempo, poi il master corregge davanti a tutti.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-correzione.png" width="560" alt="La TV durante la correzione: le parole di tutti, con i doppioni evidenziati">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-scrittura.png" width="230" alt="Il telefono mentre si scrivono le parole">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-correzione.png" width="560" alt="La TV durante la correzione: le parole di tutti, con i doppioni evidenziati">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-scrittura.png" width="230" alt="Il telefono mentre si scrivono le parole">
 </p>
 
 ## In breve
@@ -19,42 +19,42 @@ Il gioco carta e penna di sempre. La ruota sulla TV sceglie una lettera, tutti s
 1. In sala d'attesa il master può **rinominare le 5 categorie** (all'inizio Nomi, Cose, Città, Animali, Mestieri) e scegliere il **tempo per turno**: 30 o 45 secondi, 1, 1 e mezzo, 2 o 3 minuti.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master: categorie e tempo per turno">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-sala.png" width="560" alt="La TV con i giocatori entrati">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master: categorie e tempo per turno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-sala.png" width="560" alt="La TV con i giocatori entrati">
    </p>
 
 2. Il master tocca **Fai girare la ruota**. La ruota gira da sola sulla TV e si ferma su una lettera non ancora uscita.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-ruota.png" width="560" alt="La ruota sulla TV sceglie la lettera">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-ruota.png" width="230" alt="Il telefono mentre gira la ruota: Guarda la TV!">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-ruota.png" width="560" alt="La ruota sulla TV sceglie la lettera">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-ruota.png" width="230" alt="Il telefono mentre gira la ruota: Guarda la TV!">
    </p>
 
 3. Tutti scrivono una parola per categoria. Il telefono avvisa se una parola non inizia con la lettera giusta. Le parole restano segrete fino alla fine del tempo. Il turno finisce prima se tutti toccano **Ho finito**; il master può anche **fermare il tempo per tutti**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-scrittura.png" width="230" alt="Il telefono mentre si scrivono le parole">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-scrittura.png" width="560" alt="La TV durante la scrittura: lettera, tempo e quante parole ha scritto ognuno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-scrittura.png" width="230" alt="Il telefono mentre si scrivono le parole">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-scrittura.png" width="560" alt="La TV durante la scrittura: lettera, tempo e quante parole ha scritto ognuno">
    </p>
 
 4. La TV mostra le parole di tutti. Il gioco propone i punti: **3** per una parola unica, **1** per un doppione, **0** per una parola vuota o con l'iniziale sbagliata. I doppioni sono evidenziati in giallo.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-correzione.png" width="560" alt="La TV durante la correzione">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-correzione.png" width="560" alt="La TV durante la correzione">
    </p>
 
 5. Il master conferma o cambia i punti dal telefono, giocatore per giocatore, e la TV si aggiorna mentre lo fa. Gli altri vedono sul telefono i propri punti.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-correzione-admin.png" width="230" alt="Il master corregge i punti">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-correzione.png" width="230" alt="Un giocatore guarda i suoi punti durante la correzione">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-correzione-admin.png" width="230" alt="Il master corregge i punti">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-correzione.png" width="230" alt="Un giocatore guarda i suoi punti durante la correzione">
    </p>
 
 6. Con **Conferma i punti del turno** i punti si sommano. Poi il master fa partire un **Nuovo turno**, oppure tocca **Fine partita** per la classifica finale.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-telefono-punti-admin.png" width="230" alt="I punti del turno sul telefono del master">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/ncc-tv-punti.png" width="560" alt="I punti del turno e i totali sulla TV">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-punti-admin.png" width="230" alt="I punti del turno sul telefono del master">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-punti.png" width="560" alt="I punti del turno e i totali sulla TV">
    </p>
 
 ## Come funziona: TV e telefoni

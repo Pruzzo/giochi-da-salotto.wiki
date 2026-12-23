@@ -3,8 +3,8 @@
 Ognuno per sé. Tutti hanno la stessa parola sul telefono, tranne uno: l'impostore. Ognuno dà un indizio a voce, poi si discute e si vota. L'impostore fa finta di sapere, gli altri provano a smascherarlo senza regalargli la parola.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-carta-parola.png" width="230" alt="Il telefono di chi ha la parola: la carta girata con la categoria e la parola segreta">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-carta-impostore.png" width="230" alt="Il telefono dell'impostore: la stessa carta, ma dice Sei l'impostore">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-carta-parola.png" width="230" alt="Il telefono di chi ha la parola: la carta girata con la categoria e la parola segreta">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-carta-impostore.png" width="230" alt="Il telefono dell'impostore: la stessa carta, ma dice Sei l'impostore">
 </p>
 
 ## In breve
@@ -19,50 +19,50 @@ Ognuno per sé. Tutti hanno la stessa parola sul telefono, tranne uno: l'imposto
 1. In sala d'attesa il master sceglie le regole: cosa sa l'impostore (la categoria o niente), uno o due indizi a testa, quanto tempo c'è per discutere (1, 2, 3 o 5 minuti). Da 7 giocatori in su gli impostori possono essere due. Poi tocca **Dai le carte**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con le regole da scegliere">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-sala.png" width="560" alt="La TV con le regole scelte, i giocatori entrati e il QR code">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con le regole da scegliere">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-sala.png" width="560" alt="La TV con le regole scelte, i giocatori entrati e il QR code">
    </p>
 
 2. Ognuno guarda la sua carta **tenendola premuta**. Alzi il dito e si copre. Quando l'hai letta tocca **L'ho vista**. La carta dell'impostore è fatta come le altre: da lontano non si distingue.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-carta-coperta.png" width="230" alt="La carta coperta sul telefono: tieni premuto per guardarla">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-carte.png" width="560" alt="La TV con la categoria e chi ha già guardato la sua carta">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-carta-coperta.png" width="230" alt="La carta coperta sul telefono: tieni premuto per guardarla">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-carte.png" width="560" alt="La TV con la categoria e chi ha già guardato la sua carta">
    </p>
 
 3. La TV dice a chi tocca. Chi parla dice **una parola sola**, ad alta voce, legata a quella segreta, poi tocca **L'ho detto**. L'ordine è a caso: può cominciare anche l'impostore.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-tocca-a-te.png" width="230" alt="Il telefono di chi deve dare l'indizio">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-indizi.png" width="560" alt="La TV con il nome di chi parla e quelli che vengono dopo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-tocca-a-te.png" width="230" alt="Il telefono di chi deve dare l'indizio">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-indizi.png" width="560" alt="La TV con il nome di chi parla e quelli che vengono dopo">
    </p>
 
 4. Si discute. Chi si è fatto un'idea tocca **Pronto a votare**: si vota quando lo siete tutti, o a tempo scaduto.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-discussione.png" width="230" alt="Il telefono durante la discussione, con la carta da rivedere">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-discussione.png" width="560" alt="La TV con il tempo per discutere e chi è pronto a votare">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-discussione.png" width="230" alt="Il telefono durante la discussione, con la carta da rivedere">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-discussione.png" width="560" alt="La TV con il tempo per discutere e chi è pronto a votare">
    </p>
 
 5. Ognuno accusa un nome dal telefono, entro un minuto. Il voto non si cambia, e nessuno lo vede fino alla fine. Il più votato è accusato. Se in cima sono pari, non è accusato nessuno.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-voto.png" width="230" alt="Il telefono con i nomi da accusare">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-voto.png" width="560" alt="La TV con chi ha già votato">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-voto.png" width="230" alt="Il telefono con i nomi da accusare">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-voto.png" width="560" alt="La TV con chi ha già votato">
    </p>
 
 6. Se l'accusato è l'impostore, ha 45 secondi e un colpo solo per scrivere la parola. Gli altri stanno zitti. Articoli, maiuscole e accenti non contano, e nelle parole di almeno 5 lettere si perdona una lettera sbagliata.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-ultima-possibilita.png" width="230" alt="Il telefono dell'impostore scoperto mentre scrive la parola">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-ultima-possibilita.png" width="560" alt="La TV svela chi era l'impostore e aspetta la sua risposta">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-ultima-possibilita.png" width="230" alt="Il telefono dell'impostore scoperto mentre scrive la parola">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-ultima-possibilita.png" width="560" alt="La TV svela chi era l'impostore e aspetta la sua risposta">
    </p>
 
 7. La TV svela parola, impostore, voti e punti. Il master dà **Altre carte** oppure chiude con **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-svelato.png" width="560" alt="La TV a fine turno: la parola, l'impostore, chi ha accusato chi e i punti">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-telefono-svelato.png" width="230" alt="Il telefono a fine turno con i punti presi">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-svelato.png" width="560" alt="La TV a fine turno: la parola, l'impostore, chi ha accusato chi e i punti">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-telefono-svelato.png" width="230" alt="Il telefono a fine turno con i punti presi">
    </p>
 
 ## I punti
@@ -76,7 +76,7 @@ Ognuno per sé. Tutti hanno la stessa parola sul telefono, tranne uno: l'imposto
 Vince chi ha più punti quando il master tocca **Fine partita**, e prende una stella della serata.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.0/docs/img/impostore-tv-franca.png" width="560" alt="La TV quando l'impostore l'ha fatta franca: tre punti a lui">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/impostore-tv-franca.png" width="560" alt="La TV quando l'impostore l'ha fatta franca: tre punti a lui">
 </p>
 
 ## Con due impostori
