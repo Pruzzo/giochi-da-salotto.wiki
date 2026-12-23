@@ -19,7 +19,7 @@ Si usa in **due modi**, a scelta: con l'**app Android** su un telefono oppure co
 ```
 
 - **Server**: tiene la partita in memoria e parla con tutti in tempo reale. È l'app Android su un telefono o un box TV, oppure un PC con `npm start`. Non serve internet: basta che tutti siano sulla **stessa rete**.
-- **Console** (`/console`): da qui si accende un gioco, si cambia gioco o si chiude la partita. La apri da un telefono o dal PC. Non ha password: chiunque sia sulla rete può aprirla.
+- **Console** (`/console`): da qui si accende un gioco, si cambia gioco o si chiude la partita, e si sceglie l'aspetto (Kraft, il predefinito, Quaderno o Enigmistica). La apri da un telefono o dal PC. Non ha password: chiunque sia sulla rete può aprirla.
 - **TV** (`/tv`): lo schermo che tutti guardano. Mostra il QR code per entrare, la ruota, il tempo, le risposte da correggere e la classifica. Va bene il browser della smart TV, un PC collegato alla TV in HDMI, un Chromecast con browser, o l'app Android installata su un box TV.
 - **Telefoni** (`/`): ogni giocatore entra inquadrando il QR code sulla TV e scrive il suo nome. Il telefono è privato: le risposte restano segrete finché la TV non le svela.
 
@@ -36,8 +36,8 @@ Il server si fa trovare nella rete con il nome **`game.local`**, senza configura
 PC e iPhone di solito riconoscono il nome, alcuni telefoni Android e smart TV no. Il **QR code funziona su tutti i telefoni**, anche quelli che non riconoscono `game.local`: per questo è il modo consigliato per entrare. Se il nome non si apre, vedi [Risoluzione dei problemi](Risoluzione-dei-problemi#il-nome-gamelocal-non-si-apre).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
 </p>
 
 Finché nessun gioco è acceso, TV e telefoni mostrano una pagina d'attesa con il QR code. Quando dalla console accendi un gioco, tutte le pagine passano da sole al gioco: non serve ricaricare nulla.

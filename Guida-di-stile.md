@@ -1,12 +1,14 @@
 # Guida di stile
 
-Le regole per far sembrare ogni schermata parte dello stesso prodotto. Valgono per la console, l'ingresso, le sale d'attesa e l'app Android; i giochi le ereditano dai token comuni. Il mondo visivo completo (materiali, colori, componenti dei giochi) è in [`DESIGN.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.6.1/DESIGN.md).
+Le regole per far sembrare ogni schermata parte dello stesso prodotto. Valgono per la console, l'ingresso, le sale d'attesa e l'app Android; i giochi le ereditano dai token comuni. Il mondo visivo completo (materiali, colori, componenti dei giochi) è in [`DESIGN.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.18.0/DESIGN.md).
 
-Lo stile di riferimento è **Kraft**: cartone sotto, cartoncini crema sopra, titoli su nastro Dymo, testo a macchina da scrivere, timbri rossi. Quaderno ed Enigmistica restano selezionabili e seguono le stesse regole di spazio, gerarchia e voce.
+Lo stile di riferimento, e quello con cui il gioco si presenta, è **Kraft**: cartone sotto, cartoncini crema sopra, titoli su nastro Dymo, testo a macchina da scrivere, timbri rossi. Quaderno ed Enigmistica si scelgono dalla console e seguono le stesse regole di spazio, gerarchia e voce.
+
+Kraft è scritto in ogni pagina (`<html lang="it" data-style="kraft">`), così non c'è un attimo di Quaderno prima che arrivi il server. Se dalla console si sceglie un altro stile, `public/js/platform.js` lo applica subito a TV e telefoni e il server lo ricorda in `~/.giochi-da-salotto/impostazioni.json` anche dopo un riavvio. Una pagina nuova parte con lo stesso attributo.
 
 ## 1. Spazi
 
-Una scala sola, a passi di 4. Sono i token `--s1`…`--s8` in [`public/css/tokens.css`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.6.1/public/css/tokens.css); nell'app Android gli stessi valori in `dp`.
+Una scala sola, a passi di 4. Sono i token `--s1`…`--s8` in [`public/css/tokens.css`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.18.0/public/css/tokens.css); nell'app Android gli stessi valori in `dp`.
 
 | Token | Valore | Dove si usa |
 | --- | --- | --- |
@@ -51,7 +53,7 @@ Una schermata ha **una** cosa principale. Si riconosce perché è l'unica con qu
 - **Prima la scelta, poi il resto.** Nella console i giochi sono la prima cosa; indirizzi, vittorie e aspetto stanno dopo (a lato, su schermi larghi).
 - **Elenchi densi, dettagli a richiesta.** Una scheda di gioco mostra disegno, titolo, una riga e i dati. La spiegazione compare solo quando la si sceglie.
 - **Scegliere e confermare sono due gesti.** Toccare una scheda la sceglie; il comando che fa partire qualcosa per tutti sta nella barra in basso e dice cosa succede («Gioca a Anagrammi», «Passa a Anagrammi»).
-- **Ogni gioco ha un disegno.** Un pittogramma a tratto su griglia 48, tratto 2, estremità tonde, con un solo dettaglio in rosso. Sono in [`public/js/kit/art.js`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.6.1/public/js/kit/art.js); un gioco nuovo ne aggiunge uno.
+- **Ogni gioco ha un disegno.** Un pittogramma a tratto su griglia 48, tratto 2, estremità tonde, con un solo dettaglio in rosso. Sono in [`public/js/kit/art.js`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.18.0/public/js/kit/art.js); un gioco nuovo ne aggiunge uno.
 - **Ombre solo per ciò che è appoggiato.** Un cartoncino sul cartone ha un'ombra corta e calda; quello scelto si solleva e si inclina di mezzo grado. Bottoni, righe e barre restano piatti.
 - **Un solo movimento per schermata**, e deve voler dire qualcosa: il timbro che si stampa, la scheda che si apre. Con `prefers-reduced-motion` sparisce.
 - **Bersagli tattili da 48px in su**, il comando principale da 56.

@@ -3,8 +3,8 @@
 Una console di giochi per serate in compagnia: la **TV** è il tavolo comune che tutti guardano, ogni **telefono** è il foglietto privato su cui si gioca. Funziona con un'**app Android** oppure con un **server su PC**. Installa qualcosa solo chi fa da server: tutti gli altri inquadrano un QR code e giocano, senza app e senza account.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/ncc-tv-correzione.png" width="560" alt="La TV mostra le parole di tutti durante la correzione">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.6.1/docs/img/ncc-telefono-scrittura.png" width="190" alt="Il telefono di un giocatore mentre scrive le parole">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/ncc-tv-correzione.png" width="560" alt="La TV mostra le parole di tutti durante la correzione">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.18.0/docs/img/ncc-telefono-scrittura.png" width="190" alt="Il telefono di un giocatore mentre scrive le parole">
 </p>
 
 ## Chi deve installare cosa
@@ -19,17 +19,25 @@ Si può usare in **due modi**: con l'**app Android** oppure con un **server su P
 
 ## I giochi
 
-| Gioco | In breve |
-| --- | --- |
-| **Nomi, cose e città** | La ruota sceglie la lettera, tutti scrivono 5 parole a tempo, il master corregge sulla TV. |
-| **Codice segreto** | Lo schermo nasconde 4 pastelli; ognuno prova a indovinarli dal telefono con l'aiuto dei pallini. |
-| **L'impiccato** | Ognuno indovina la stessa parola sul suo telefono, la TV mostra l'omino di tutti. |
-| **Anagrammi** | 8 lettere estratte, più parole possibile in tempo; vale doppio quella trovata solo da te. |
-| **Piacere!** | Una fila di persone si presenta sulla TV, poi tornano sul telefono con altri vestiti: chi è? Ogni errore costa 5 secondi. |
-| **Labirinto al buio** | A squadre di due: uno muove l'omino al buio con la torcia sul telefono, l'altro ha la mappa, che ogni tanto si capovolge. |
-| **Disinnesca la bomba** | A squadre di due: uno ha la bomba sul telefono, l'altro il manuale per smontarla. |
+Ognuno per sé:
 
-Fino a 12 giocatori per partita. Regole complete in [Come si gioca](Come-si-gioca). I giochi a squadre vogliono un numero pari di giocatori: regole in [Giochi a squadre](Giochi-a-squadre).
+- **[Babbo Natale si è perso](Babbo-Natale-si-e-perso)**: stessa lista di regali per tutti. Si compra e si rivende tra le città, poi si cerca Babbo Natale dietro le finestre. Vince chi lo trova presto e con più monete in tasca.
+- **[Nomi, cose e città](Nomi-cose-e-citta)**: la ruota sceglie la lettera, tutti scrivono 5 parole a tempo, il master corregge sulla TV.
+- **[L'impostore](L-impostore)**: tutti hanno la stessa parola, tranne uno. Un indizio a testa, a voce, poi si vota chi stava fingendo.
+- **[Codice segreto](Codice-segreto)**: lo schermo nasconde 4 pastelli e ognuno prova a indovinarli dal telefono, con l'aiuto dei pallini.
+- **[L'impiccato](L-impiccato)**: tutti indovinano la stessa parola, ognuno sul suo telefono. La TV mostra l'omino di tutti.
+- **[Anagrammi](Anagrammi)**: 8 lettere estratte, più parole possibile a tempo. Quella trovata solo da te vale doppio.
+- **[Piacere!](Piacere)**: una fila di persone si presenta sulla TV, poi tornano sul telefono con altri vestiti: chi è? Ogni errore costa 5 secondi.
+- **[Esci dalla città](Esci-dalla-citta)**: la TV mostra la città per pochi secondi, poi si guida dal telefono e l'uscita si trova a memoria. Occhio alle volanti e ai posti di blocco.
+- **[Cronoscalata](Cronoscalata)** (alpha): una salita vera di Genova, o il Col de Turini, curva per curva. Si guida dal telefono e conta il tempo migliore.
+
+A squadre di due, solo in numero pari ([regole comuni](Giochi-a-squadre)):
+
+- **[Labirinto al buio](Labirinto-al-buio)**: uno muove l'omino al buio con la torcia sul telefono, l'altro ha la mappa, che ogni tanto si capovolge.
+- **[Disinnesca la bomba](Disinnesca-la-bomba)**: uno ha la bomba sul telefono, l'altro il manuale per smontarla.
+- **[Rally a due](Rally-a-due)** (alpha): colline piene di bivi, nella nebbia. Il pilota vede il bivio solo quando ci arriva, il navigatore sa dove girare.
+
+Fino a 12 giocatori per partita. Come si accende un gioco, come si entra e come si vincono le stelle della serata è in [Come si gioca](Come-si-gioca).
 
 ## Chi fa da server
 
@@ -49,7 +57,7 @@ In tutti e due i casi i giochi sono gli stessi e TV e telefoni li aprono nel bro
 1. [Come funziona](Come-funziona): server, console, TV e telefoni, e cosa serve in rete.
 2. [App Android](App-Android): un telefono o un box TV fa da server, anche senza Wi-Fi di casa.
 3. [Installazione sul PC](Installazione-sul-PC): Windows, macOS e Linux, passo per passo.
-4. [Come si gioca](Come-si-gioca): dall'accensione alla classifica, con le regole di ogni gioco.
-5. [Giochi a squadre](Giochi-a-squadre): Labirinto al buio e Disinnesca la bomba, con il manuale della bomba.
+4. [Come si gioca](Come-si-gioca): dall'accensione alla classifica, le regole comuni e una pagina per ogni gioco.
+5. [Giochi a squadre](Giochi-a-squadre): come si formano le squadre e si scelgono i ruoli.
 6. [Risoluzione dei problemi](Risoluzione-dei-problemi): i telefoni non entrano, il QR porta altrove, il server si spegne.
 7. [Sviluppo](Sviluppo): com'è fatto il codice, come aggiungere un gioco, come compilare l'APK.
