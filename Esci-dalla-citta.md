@@ -3,8 +3,8 @@
 Ognuno per sé. La TV mostra la mappa di una città per pochi secondi, poi ognuno si ritrova al volante, di notte, sul suo telefono. L'uscita è una sola e la strada va ricordata a memoria. Vince chi esce prima.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-tv-mappa.png" width="560" alt="La TV mostra la mappa della città con partenza, uscita, volanti e insegne, e i secondi che restano">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-telefono-guida.png" width="230" alt="Il telefono durante la guida: la strada di notte tra i palazzi e i quattro tasti">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-tv-mappa.png" width="560" alt="La TV mostra la mappa della città con partenza, uscita, volanti e insegne, e i secondi che restano">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-telefono-guida.png" width="230" alt="Il telefono durante la guida: la strada di notte tra i palazzi e i quattro tasti">
 </p>
 
 ## In breve
@@ -25,19 +25,19 @@ Ognuno per sé. La TV mostra la mappa di una città per pochi secondi, poi ognun
    | *Difficile* | 7 secondi | 6, più veloci | 3 | no |
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con città e livello">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master con città e livello">
    </p>
 
 2. Il master tocca **Mostra la città**. Sulla TV compare la mappa: le strade e i vicoli ciechi, le insegne (MOTEL, BAR, PIZZA…), la **partenza** con la freccia del verso in cui si parte, l'**uscita** sul bordo e le **volanti** nel punto da cui partono. I telefoni dicono solo **Guarda la TV!** e contano i secondi.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-telefono-guarda-la-tv.png" width="230" alt="Il telefono mentre la mappa è sulla TV: Guarda la TV! e i secondi che restano">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-telefono-guarda-la-tv.png" width="230" alt="Il telefono mentre la mappa è sulla TV: Guarda la TV! e i secondi che restano">
    </p>
 
 3. La mappa sparisce, conto alla rovescia **3, 2, 1**, e si parte tutti insieme.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-tv-via.png" width="560" alt="La TV durante il conto alla rovescia: Al volante! Si guida dal telefono">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-tv-via.png" width="560" alt="La TV durante il conto alla rovescia: Al volante! Si guida dal telefono">
    </p>
 
 4. Sul telefono si guida in prima persona, con due mani: a sinistra **Sinistra** e **Destra** per sterzare, a destra **Freno** e **Gas**. Tenendo premuto Freno da fermi si va in retromarcia. Contro un palazzo l'auto rallenta, senza altre penalità.
@@ -49,15 +49,15 @@ Ognuno per sé. La TV mostra la mappa di una città per pochi secondi, poi ognun
 7. Chi esce vede il suo tempo e quante volte l'ha fermato la polizia. Il tempo massimo è 3 minuti. Chi è uscito, se è il master, può **fermare il tempo per tutti**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-telefono-uscita.png" width="230" alt="Il telefono di chi è uscito: Sei fuori! con il tempo e le fermate">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-tv-fuga-2.png" width="560" alt="La TV durante la fuga: chi è fuori e in quanto tempo, chi è ancora in città">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-telefono-uscita.png" width="230" alt="Il telefono di chi è uscito: Sei fuori! con il tempo e le fermate">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-tv-fuga-2.png" width="560" alt="La TV durante la fuga: chi è fuori e in quanto tempo, chi è ancora in città">
    </p>
 
 8. A fine turno la TV mostra la classifica e la città con i posti di blocco e la strada fatta da ognuno, ciascuno col suo colore. Sul telefono ognuno rivede la sua. Poi il master tocca **Un'altra città**, sempre nuova, oppure **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-tv-fine-turno.png" width="560" alt="La TV a fine turno: classifica con tempi, fermate e punti, e la strada di ognuno sulla mappa">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-telefono-fine-turno.png" width="230" alt="Il telefono a fine turno: il proprio posto, i punti e la propria strada">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-tv-fine-turno.png" width="560" alt="La TV a fine turno: classifica con tempi, fermate e punti, e la strada di ognuno sulla mappa">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-telefono-fine-turno.png" width="230" alt="Il telefono a fine turno: il proprio posto, i punti e la propria strada">
    </p>
 
 ## Come funziona: TV e telefoni
@@ -70,7 +70,7 @@ Ognuno per sé. La TV mostra la mappa di una città per pochi secondi, poi ognun
 | Fine turno | Classifica e strada di tutti sulla mappa. | Il proprio posto, i punti e la propria strada. |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/esci-tv-fuga.png" width="560" alt="La TV durante la fuga, con le insegne in fondo">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/esci-tv-fuga.png" width="560" alt="La TV durante la fuga, con le insegne in fondo">
 </p>
 
 ## Punti

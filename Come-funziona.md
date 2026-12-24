@@ -36,8 +36,8 @@ Il server si fa trovare nella rete con il nome **`game.local`**, senza configura
 PC e iPhone di solito riconoscono il nome, alcuni telefoni Android e smart TV no. Il **QR code funziona su tutti i telefoni**, anche quelli che non riconoscono `game.local`: per questo è il modo consigliato per entrare. Se il nome non si apre, vedi [Risoluzione dei problemi](Risoluzione-dei-problemi#il-nome-gamelocal-non-si-apre).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/console.png" width="230" alt="La console sul telefono: l'elenco dei giochi">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/tv-attesa.png" width="520" alt="La TV quando nessun gioco è acceso">
 </p>
 
 Finché nessun gioco è acceso, TV e telefoni mostrano una pagina d'attesa con il QR code. Quando dalla console accendi un gioco, tutte le pagine passano da sole al gioco: non serve ricaricare nulla.

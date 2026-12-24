@@ -3,8 +3,8 @@
 A squadre di due. Uno cammina al buio in un labirinto pieno di bombe, con una torcia che illumina solo la casella dove si trova. L'altro ha la mappa, ma la mappa non dice dov'è l'omino e ogni tanto si capovolge. Per uscire bisogna parlarsi.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-esploratore.png" width="230" alt="Il telefono dell'esploratore: la torcia illumina solo la sua casella, sotto le quattro frecce">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-navigatore.png" width="230" alt="Il telefono del navigatore: la mappa intera con muri, decori, bombe e uscita">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-esploratore.png" width="230" alt="Il telefono dell'esploratore: la torcia illumina solo la sua casella, sotto le quattro frecce">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-navigatore.png" width="230" alt="Il telefono del navigatore: la mappa intera con muri, decori, bombe e uscita">
 </p>
 
 ## In breve
@@ -25,36 +25,36 @@ A squadre di due. Uno cammina al buio in un labirinto pieno di bombe, con una to
    | Grande | 11×11 | 8 |
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-sala-admin.png" width="230" alt="La sala d'attesa sul telefono del master, con grandezza del labirinto e tempo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-sala-admin.png" width="230" alt="La sala d'attesa sul telefono del master, con grandezza del labirinto e tempo">
    </p>
 
 2. Si formano le squadre, ognuna dà un nome e sceglie chi fa l'esploratore e chi il navigatore. Il master tocca **Via!** e tutte le squadre partono insieme, ognuna nel suo labirinto.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-ruoli.png" width="230" alt="Il telefono durante la scelta dei ruoli: il compagno ha già preso l'esploratore">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-tv-ruoli.png" width="560" alt="La TV con le due squadre, i nomi e i ruoli scelti">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-ruoli.png" width="230" alt="Il telefono durante la scelta dei ruoli: il compagno ha già preso l'esploratore">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-tv-ruoli.png" width="560" alt="La TV con le due squadre, i nomi e i ruoli scelti">
    </p>
 
 3. L'esploratore racconta cosa vede: il colore o il simbolo della casella, dove sono i muri. Il navigatore cerca sulla mappa le caselle che corrispondono, capisce dov'è l'omino e lo guida a voce fino all'uscita, lontano dalle bombe.
 4. **Ogni 8 passi la mappa del navigatore si capovolge**, una volta in orizzontale (destra e sinistra scambiate) e una in verticale (sopra e sotto). Non torna mai dritta. Il telefono lo scrive in grande, e otto quadratini in fondo dicono quanti passi mancano alla prossima volta. Il navigatore deve tradurre: *"sulla mia mappa vai a destra"* può voler dire *"vai a sinistra"*.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-navigatore-2.png" width="230" alt="La mappa del navigatore capovolta in orizzontale, con l'avviso in alto">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-navigatore-2.png" width="230" alt="La mappa del navigatore capovolta in orizzontale, con l'avviso in alto">
    </p>
 
 5. Chi finisce su una bomba salta in aria e **torna alla partenza**. La bomba scoppiata sparisce dalla mappa: il navigatore sa almeno dove ricominciare.
 6. L'omino esce dalla porta sul bordo del labirinto, toccando la freccia verso la porta mentre ci è sopra. Le altre squadre continuano fino allo scadere del tempo.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-usciti.png" width="230" alt="Il telefono dell'esploratore sulla casella dell'uscita: la porta e la freccia verde">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-tv-usciti.png" width="560" alt="La TV quando una squadra esce: Usciti per primi!">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-usciti.png" width="230" alt="Il telefono dell'esploratore sulla casella dell'uscita: la porta e la freccia verde">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-tv-usciti.png" width="560" alt="La TV quando una squadra esce: Usciti per primi!">
    </p>
 
 7. A fine turno la TV svela il labirinto di ogni squadra, con la strada fatta, le bombe prese e i punti. Il master sceglie se fare un **Nuovo turno**, con i ruoli scambiati, oppure **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-tv-fine-turno.png" width="560" alt="La TV a fine turno: il labirinto di ogni squadra con la strada fatta e i punti">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-telefono-fine-turno-admin.png" width="230" alt="Il telefono del master a fine turno: com'è andata e i tasti per continuare">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-tv-fine-turno.png" width="560" alt="La TV a fine turno: il labirinto di ogni squadra con la strada fatta e i punti">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-telefono-fine-turno-admin.png" width="230" alt="Il telefono del master a fine turno: com'è andata e i tasti per continuare">
    </p>
 
 ## Come funziona: chi vede cosa
@@ -68,7 +68,7 @@ A squadre di due. Uno cammina al buio in un labirinto pieno di bombe, con una to
 La torcia sta sul telefono e non sulla TV: guardando la TV il navigatore vedrebbe dov'è l'omino. Per lo stesso motivo il compagno non deve vedere il tuo schermo.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/labirinto-tv-gioco.png" width="560" alt="La TV durante il turno: il tempo e, per ogni squadra, i passi fatti">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/labirinto-tv-gioco.png" width="560" alt="La TV durante il turno: il tempo e, per ogni squadra, i passi fatti">
 </p>
 
 **Il labirinto**

@@ -70,6 +70,13 @@ Per un gioco a squadre da due c'è già tutta la parte comune: scelta del colore
 - `view()` manda a ogni telefono solo la sua carta (`you.card`) e alla TV nessuna. Parola, impostore e voti escono a turno finito; l'impostore scoperto esce nella fase `guess`. Un campo nuovo nello stato deve rispettare questa regola: c'è un test che cerca la parola in ogni vista.
 - Chi si disconnette tiene il posto, perché mentre si parla i telefoni si bloccano. Il posto lo perde solo chi esce con `leave` (oggi il telefono lo offre solo in sala d'attesa e a fine partita): se era l'impostore, il turno si annulla. Il master può andare avanti senza aspettare (`advance`).
 
+## Le carte di Non dirlo!
+
+- `games/non-dirlo/cards.js` ha una carta per riga: `Pizza: mozzarella, pomodoro, Napoli, forno, margherita`. Le vietate sono sempre cinque, e devono essere quelle che vengono in bocca per prime. Un test controlla che siano cinque, diverse, e che nessuna parola si ripeta.
+- Le due squadre stanno in `game.js` e non usano `games/shared/teams.js`, che è fatto per le coppie con due ruoli fissi. `members` è anche la fila di chi spiega: il primo spiega, poi va in fondo.
+- La carta in gioco (`you.card`) va solo a chi spiega e agli avversari. TV e compagni ricevono solo le parole già chiuse: c'è un test che cerca la parola in ogni vista.
+- Ogni tocco porta il numero della carta che si stava guardando (`n`). Se intanto la carta è cambiata non succede niente: due **Beccato!** insieme ne bruciano una sola.
+
 ## Le persone di Piacere!
 
 Le persone sono disegnate dal codice, non da immagini, e ogni turno ne escono di nuove.
@@ -91,9 +98,9 @@ Le persone sono disegnate dal codice, non da immagini, e ogni turno ne escono di
 
 ## Le strade di Cronoscalata
 
-- Le strade si costruiscono fuori dall'app, con gli script in `tools/tracciati/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/tools/tracciati/README.md)): da pochi punti GPS a un file JSON con terreno, strade, ponti, gallerie, palazzi, alberi e percorso. I dati sono di OpenStreetMap, le quote di TINITALY 10 m (INGV); dove ci sono i riquadri del rilievo LiDAR a 1 m del Ministero dell'Ambiente, scaricati a mano, l'altezza dei palazzi e gli alberi vengono da lì. Il percorso rispetta i sensi unici. Sui pendii ripidi la strada resta in piano con un muro a monte o un parapetto a valle (campo `walls`).
+- Le strade si costruiscono fuori dall'app, con gli script in `tools/tracciati/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/tools/tracciati/README.md)): da pochi punti GPS a un file JSON con terreno, strade, ponti, gallerie, palazzi, alberi e percorso. I dati sono di OpenStreetMap, le quote di TINITALY 10 m (INGV); dove ci sono i riquadri del rilievo LiDAR a 1 m del Ministero dell'Ambiente, scaricati a mano, l'altezza dei palazzi e gli alberi vengono da lì. Il percorso rispetta i sensi unici. Sui pendii ripidi la strada resta in piano con un muro a monte o un parapetto a valle (campo `walls`).
 - `genera.py` scrive il tracciato in `games/cronoscalata/public/tracciati/<id>.json` e aggiorna `indice.json`: nome, lunghezza, dislivello e una traccia semplificata per la mappa sulla TV. Il server legge solo l'indice; ogni telefono scarica il tracciato intero, circa 2 MB.
-- Il motore di partenza è quello con la fisica vera: Babylon.js con Havok, in `client-babylon/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/client-babylon/README.md)). Si compila con `npm run build` dentro `client-babylon/` e finisce in `games/cronoscalata/public/babylon/`, che va nel repository perché l'app funziona senza internet. Le auto (Trueno, Polo, Fiesta) sono modelli GLB in `client-babylon/public/auto/`; la Fiesta si prepara con `tools/auto/prepara_fiesta.py`, che stacca il volante e la ridipinge.
+- Il motore di partenza è quello con la fisica vera: Babylon.js con Havok, in `client-babylon/` (vedi il suo [README](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/client-babylon/README.md)). Si compila con `npm run build` dentro `client-babylon/` e finisce in `games/cronoscalata/public/babylon/`, che va nel repository perché l'app funziona senza internet. Le auto (Trueno, Polo, Fiesta) sono modelli GLB in `client-babylon/public/auto/`; la Fiesta si prepara con `tools/auto/prepara_fiesta.py`, che stacca il volante e la ridipinge.
 - Il motore leggero, per i telefoni lenti, è quello di prima: `scena.js` costruisce la scena con Three.js 0.160, che sta in `public/vendor/` perché l'app funziona senza internet. Le texture sono disegnate su canvas. Il telefono costruisce solo quello che sta a 220-280 metri dal percorso; oltre c'è la nebbia.
 - `guida.js` è la fisica del motore leggero: una sala giochi, non una simulazione. L'auto resta nella carreggiata del percorso, la pendenza toglie o dà velocità, il passo di calcolo è di 20 ms anche se i fotogrammi sono pochi, così un telefono lento non va più piano.
 - `stage.js` sceglie il motore (Babylon, se il telefono non ha acceso *Motore leggero*; Rally a due usa sempre Babylon). La scena si prepara in sala d'attesa e resta viva tra un giro e l'altro: lo stesso canvas passa dalla pagina del conto alla rovescia a quella della guida. Anche i comandi sono comuni alle due pagine.
@@ -119,7 +126,7 @@ Mancano ancora:
 
 ## L'app Android
 
-In `android/`: un'app Java che contiene Node.js ([nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) 18) e fa girare `server/index.js` così com'è. Istruzioni di compilazione, firma e struttura in [`android/README.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/android/README.md).
+In `android/`: un'app Java che contiene Node.js ([nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) 18) e fa girare `server/index.js` così com'è. Istruzioni di compilazione, firma e struttura in [`android/README.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/android/README.md).
 
 In breve:
 
@@ -143,7 +150,7 @@ node docs/tools/partite/gira.mjs rally bomba # solo alcuni
 ```
 
 - `docs/tools/screenshots.mjs` accende un server, apre una TV e tre telefoni e gioca una partita vera. Con `ONLY=piacere` rifà solo Piacere!.
-- `docs/tools/partite/gira.mjs` accende il server con una **spia** (`spia.mjs`): un piccolo server accanto a quello vero che dice ai giocatori automatici lo stato segreto (la parola, il codice, la strada per l'uscita) e porta avanti le partite che in Chrome senza schermo andrebbero troppo piano, come la guida o la bomba. Poi lancia uno script per gioco (`babbo-natale`, `parole` per Codice segreto, L'impiccato e Anagrammi, `impostore`, `esci-dalla-citta`, `cronoscalata`, `labirinto`, `bomba`, `rally`), uno alla volta. Con `PAROLE=codice` (o `impiccato`, `anagrammi`) fa solo quel gioco.
+- `docs/tools/partite/gira.mjs` accende il server con una **spia** (`spia.mjs`): un piccolo server accanto a quello vero che dice ai giocatori automatici lo stato segreto (la parola, il codice, la strada per l'uscita) e porta avanti le partite che in Chrome senza schermo andrebbero troppo piano, come la guida o la bomba. Poi lancia uno script per gioco (`babbo-natale`, `parole` per Codice segreto, L'impiccato e Anagrammi, `impostore`, `non-dirlo`, `esci-dalla-citta`, `cronoscalata`, `labirinto`, `bomba`, `rally`), uno alla volta. Con `PAROLE=codice` (o `impiccato`, `anagrammi`) fa solo quel gioco.
 - I nomi seguono `docs/img/<gioco>-tv-*.png` e `docs/img/<gioco>-telefono-*.png`. `OUT=cartella` li salva altrove, per guardarli prima di sostituirli.
 - Le partite cambiano ogni volta (città, parole, percorsi): dopo averle rifatte, conviene riguardare le immagini e il testo che le descrive.
 - Sui PC con poca memoria Chrome può fallire con `ERR_INSUFFICIENT_RESOURCES` se `/tmp` è pieno: meglio un gioco alla volta.

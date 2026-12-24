@@ -3,8 +3,8 @@
 La vigilia di Natale Babbo Natale si è perso, e i regali sono rimasti sparsi per le bancarelle dei paesi del Nord. Prima di riportarlo a casa bisogna recuperarli tutti. Ognuno gioca sul suo telefono, tutti con la stessa lista e con gli stessi turni. Chi trova Babbo Natale prende punti: le monete che gli restano, più un premio se lo trova presto. Vince chi fa più punti.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-piazza.png" width="230" alt="Il telefono in piazza a Valgelata: il paesaggio della città e un edificio per ogni posto">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-tv-turno.png" width="560" alt="La TV durante un turno: la lista, il tempo, monete e regali di ognuno e le offerte del momento">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-piazza.png" width="230" alt="Il telefono in piazza a Valgelata: il paesaggio della città e un edificio per ogni posto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-tv-turno.png" width="560" alt="La TV durante un turno: la lista, il tempo, monete e regali di ognuno e le offerte del momento">
 </p>
 
 ## In breve
@@ -29,8 +29,8 @@ Il master sceglie la difficoltà:
 Sceglie anche il tempo per turno: 20, 30 o 45 secondi. All'inizio è 30.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master: difficoltà e tempo per turno">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-tv-sala.png" width="560" alt="La TV in sala d'attesa con le regole della partita e il QR code">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master: difficoltà e tempo per turno">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-tv-sala.png" width="560" alt="La TV in sala d'attesa con le regole della partita e il QR code">
 </p>
 
 Le città sono Valgelata, Borgocannella e Pinofiocco. Con Media si aggiungono Torronia, Lumicino e Campanella, con Difficile anche Brinamonte, Slittopoli e Zuccherina. Ognuna ha il suo paesaggio. Si parte tutti da Valgelata.
@@ -44,8 +44,8 @@ A fine turno si cambia città, sempre. Si tocca **Parti**, si sceglie dove andar
 Chi non ha scelto quando scade il tempo parte per la città successiva dell'elenco: da Valgelata a Borgocannella, da Borgocannella a Pinofiocco, e dall'ultima si torna a Valgelata. Anche chi ha il telefono spento o scollegato parte così.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-dove-vai.png" width="230" alt="Dove vai? Un biglietto per città, con quello che ci si trova">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-slitta.png" width="230" alt="In viaggio sulla slitta, in attesa che gli altri partano">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-dove-vai.png" width="230" alt="Dove vai? Un biglietto per città, con quello che ci si trova">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-slitta.png" width="230" alt="In viaggio sulla slitta, in attesa che gli altri partano">
 </p>
 
 ## La barra in alto
@@ -53,7 +53,7 @@ Chi non ha scelto quando scade il tempo parte per la città successiva dell'elen
 In alto sul telefono ci sono sempre il turno, il tempo che resta, le monete e i regali della lista già presi, per esempio 2/4. Toccando i regali si apre la lista: una riga per regalo, con le città dove lo vende una bancarella, e sotto quello che hai nella borsa.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-lista.png" width="230" alt="La lista dei regali: quelli presi sono spuntati, sotto gli altri la città dove si trovano">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-lista.png" width="230" alt="La lista dei regali: quelli presi sono spuntati, sotto gli altri la città dove si trovano">
 </p>
 
 ## Le città e i posti
@@ -68,7 +68,7 @@ Ogni città ha 1 o 2 posti. Un posto può essere:
 Ogni partita ha un'osteria e un banco dei pegni. Quando si sceglie dove andare si vede cosa c'è in ogni città e cosa tratta ogni bancarella. I prezzi si vedono solo entrando.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-bancarella.png" width="230" alt="Dentro una bancarella: prezzi, regali della lista in giallo, Compra e Vendi">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-bancarella.png" width="230" alt="Dentro una bancarella: prezzi, regali della lista in giallo, Compra e Vendi">
 </p>
 
 Chi resta con meno di 2 monete e niente da vendere riceve 5 monete dagli elfi al turno dopo. Così nessuno resta bloccato.
@@ -108,7 +108,7 @@ Ogni oggetto ha un valore normale. Ogni 2 turni i prezzi cambiano per tutti insi
 Si guadagna comprando quello che costa la metà e rivendendolo dove vale di più. Con 2 turni di prezzi fermi c'è il tempo di comprare in una città e rivendere nella prossima. Indovinare dove andrà bene è la parte di fortuna. Capire come sfruttarlo è la parte di bravura.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-prezzi.png" width="230" alt="L'avviso dei prezzi cambiati: per ogni oggetto, dove costa di più e dove di meno">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-prezzi.png" width="230" alt="L'avviso dei prezzi cambiati: per ogni oggetto, dove costa di più e dove di meno">
 </p>
 
 Ognuno ha il suo mercato: quello che compri tu non sparisce per gli altri. I cambi di prezzo però sono uguali per tutti. La fortuna è la stessa per ogni giocatore, e vince chi la usa meglio.
@@ -120,7 +120,7 @@ I soldi di partenza non bastano a comprare tutta la lista al prezzo normale. Sen
 Appena hai l'ultimo regalo le bancarelle e il banco dei pegni chiudono, e al posto della piazza compaiono le case: 3 per città, con 4 finestre ciascuna. Osteria e stazione restano aperte.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-case.png" width="230" alt="Lista completa: le bancarelle chiudono e compaiono le case con le finestre">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-case.png" width="230" alt="Lista completa: le bancarelle chiudono e compaiono le case con le finestre">
 </p>
 
 Da qui a ogni turno scegli una cosa sola:
@@ -138,9 +138,9 @@ Babbo Natale si è perso in una sola città, mai a Valgelata, nella stessa fines
 Quando lo trovi, Babbo Natale si affaccia sorridente dalla finestra.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-finestra-vuota.png" width="230" alt="Una finestra vuota: si aspetta il turno dopo">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-indizi-case.png" width="230" alt="Le case della città giusta: la renna sul tetto, le impronte nella neve, le finestre accese">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-trovato.png" width="230" alt="Trovato! Babbo Natale alla finestra e i punti">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-finestra-vuota.png" width="230" alt="Una finestra vuota: si aspetta il turno dopo">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-indizi-case.png" width="230" alt="Le case della città giusta: la renna sul tetto, le impronte nella neve, le finestre accese">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-trovato.png" width="230" alt="Trovato! Babbo Natale alla finestra e i punti">
 </p>
 
 ## I punti
@@ -159,9 +159,9 @@ Chi non lo trova fa 0 punti. A pari punti vince chi è arrivato prima. La partit
 Mostra il turno con il tempo che resta e a che punto è ogni giocatore: le monete, i regali della lista già trovati e la città dove si trova, o dove sta andando. Accanto restano sempre in vista le offerte del momento: una riga per oggetto, con le città dove costa di più o di meno. Quando i prezzi cambiano il pannello lo annuncia. A fine partita mostra la classifica e dove si era perso Babbo Natale.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-tv-case.png" width="560" alt="La TV quando un giocatore ha la lista completa e cerca nelle case">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-tv-fine.png" width="560" alt="La TV a fine partita: la classifica e dove si era perso Babbo Natale">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/babbo-telefono-fine.png" width="230" alt="Il telefono del vincitore a fine partita">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-tv-case.png" width="560" alt="La TV quando un giocatore ha la lista completa e cerca nelle case">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-tv-fine.png" width="560" alt="La TV a fine partita: la classifica e dove si era perso Babbo Natale">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/babbo-telefono-fine.png" width="230" alt="Il telefono del vincitore a fine partita">
 </p>
 
 ## Come funziona: TV e telefoni

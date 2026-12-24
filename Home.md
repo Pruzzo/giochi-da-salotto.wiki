@@ -3,8 +3,8 @@
 Una console di giochi per serate in compagnia: la **TV** è il tavolo comune che tutti guardano, ogni **telefono** è il foglietto privato su cui si gioca. Funziona con un'**app Android** oppure con un **server su PC**. Installa qualcosa solo chi fa da server: tutti gli altri inquadrano un QR code e giocano, senza app e senza account.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-correzione.png" width="560" alt="La TV mostra le parole di tutti durante la correzione">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-scrittura.png" width="190" alt="Il telefono di un giocatore mentre scrive le parole">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/ncc-tv-correzione.png" width="560" alt="La TV mostra le parole di tutti durante la correzione">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/ncc-telefono-scrittura.png" width="190" alt="Il telefono di un giocatore mentre scrive le parole">
 </p>
 
 ## Chi deve installare cosa
@@ -25,6 +25,7 @@ Parole:
 
 - **[Nomi, cose e città](Nomi-cose-e-citta)**: la ruota sceglie la lettera, tutti scrivono 5 parole a tempo, il master corregge sulla TV. *Al volo.*
 - **[L'impostore](L-impostore)**: tutti hanno la stessa parola, tranne uno. Un indizio a testa, a voce, poi si vota chi stava fingendo. *Al volo.*
+- **[Non dirlo!](Non-dirlo)**: due squadre, una parola da spiegare e cinque che non si possono dire. Gli avversari controllano, col dito sul tasto **Beccato!** *Al volo.*
 - **[L'impiccato](L-impiccato)**: tutti indovinano la stessa parola, ognuno sul suo telefono. La TV mostra l'omino di tutti. *Al volo.*
 - **[Anagrammi](Anagrammi)**: 8 lettere estratte, più parole possibile a tempo. Quella trovata solo da te vale doppio. *Serve attenzione.*
 

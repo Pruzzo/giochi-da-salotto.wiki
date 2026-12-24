@@ -47,8 +47,8 @@ Gli aggiornamenti poi li cerca l'app da sola: vedi [Aggiornare l'app](#aggiornar
 Apri **Giochi da salotto**. Il server si accende da solo:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-avvio.png" width="230" alt="L'app mentre il server si accende">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-acceso.png" width="230" alt="L'app con il server acceso: indirizzo sulla barra in alto, console sotto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-avvio.png" width="230" alt="L'app mentre il server si accende">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-acceso.png" width="230" alt="L'app con il server acceso: indirizzo sulla barra in alto, console sotto">
 </p>
 
 - La prima volta ci vuole qualche secondo in più: l'app prepara i file del server.
@@ -79,7 +79,7 @@ Anche chi tiene il telefono server può giocare: nella console tocca **Entra a g
 Il server resta acceso anche se spegni lo schermo o passi a un'altra app, finché c'è la sua notifica:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-notifica.png" width="420" alt="La notifica del server acceso con il pulsante Spegni">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-notifica.png" width="420" alt="La notifica del server acceso con il pulsante Spegni">
 </p>
 
 L'app tiene il Wi-Fi sveglio a bassa latenza, così i telefoni non sentono ritardi. Ricordati di **spegnerlo** a fine serata (dall'app o dal pulsante **Spegni** della notifica): un server acceso consuma batteria.
@@ -115,8 +115,8 @@ L'app controlla da sola se è uscita una versione nuova. Lo fa ogni volta che si
 Quando c'è una versione nuova, sul menu **⋮** compare un **pallino rosso**.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-aggiornamento-menu.png" width="230" alt="Il pallino rosso sul menu e la voce Aggiorna alla 1.16.0">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-aggiornamento-conferma.png" width="230" alt="L'app dice quanto pesa l'aggiornamento e che la partita in corso finisce">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-aggiornamento-menu.png" width="230" alt="Il pallino rosso sul menu e la voce Aggiorna alla 1.16.0">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-aggiornamento-conferma.png" width="230" alt="L'app dice quanto pesa l'aggiornamento e che la partita in corso finisce">
 </p>
 
 1. Apri il menu **⋮** e tocca **Aggiorna alla …**.
@@ -127,8 +127,8 @@ Quando c'è una versione nuova, sul menu **⋮** compare un **pallino rosso**.
 6. L'app si chiude. Quando Android ha finito, riaprila.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-aggiornamento-download.png" width="230" alt="Sulla barra la percentuale del download">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-aggiornamento-android.png" width="230" alt="Android chiede Vuoi aggiornare questa app?">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-aggiornamento-download.png" width="230" alt="Sulla barra la percentuale del download">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-aggiornamento-android.png" width="230" alt="Android chiede Vuoi aggiornare questa app?">
 </p>
 
 Per controllare a mano c'è **Cerca aggiornamenti** nel menu **⋮**. Subito sotto è scritta la versione che hai.
@@ -142,7 +142,7 @@ Puoi sempre aggiornare anche a mano: scarica l'APK dalle [release](https://githu
 Apri il menu **⋮** e tocca **Registro**. Il registro si aggiorna da solo e racconta ogni passaggio:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/app-log.png" width="230" alt="Il registro del server nell'app">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/app-log.png" width="230" alt="Il registro del server nell'app">
 </p>
 
 - il modello del telefono, la versione di Android e l'architettura;

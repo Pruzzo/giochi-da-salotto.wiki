@@ -3,8 +3,8 @@
 Ognuno per sé. Lo schermo nasconde una fila di 4 pastelli e nessuno sa quali sono, nemmeno il master. Ognuno prova a indovinarli dal suo telefono, aiutato dai pallini: chi ci arriva con meno tentativi fa più punti.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-telefono-gioco.png" width="230" alt="Il telefono con i tentativi fatti, i pallini e i pastelli per comporre il prossimo">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-tv-gioco.png" width="560" alt="La TV mostra i pallini di ognuno, non i pastelli">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-telefono-gioco.png" width="230" alt="Il telefono con i tentativi fatti, i pallini e i pastelli per comporre il prossimo">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-tv-gioco.png" width="560" alt="La TV mostra i pallini di ognuno, non i pastelli">
 </p>
 
 ## In breve
@@ -18,13 +18,13 @@ Ognuno per sé. Lo schermo nasconde una fila di 4 pastelli e nessuno sa quali so
 1. In sala d'attesa il master sceglie tra quanti pastelli si pesca (6 o 8), se il codice può ripetere un colore e quanto dura il turno (2, 3, 5 o 8 minuti).
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master: pastelli, colori ripetuti e tempo">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-telefono-sala-admin.png" width="230" alt="La sala d'attesa del master: pastelli, colori ripetuti e tempo">
    </p>
 
 2. Il master tocca **Fai scegliere il codice**. Sulla TV quattro pastelli si mescolano e uno scarabocchio li copre.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-tv-inizio.png" width="560" alt="La TV a inizio turno: il codice scelto e coperto dagli scarabocchi">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-tv-inizio.png" width="560" alt="La TV a inizio turno: il codice scelto e coperto dagli scarabocchi">
    </p>
 
 3. Ognuno compone una fila di 4 pastelli sul telefono e tocca **Prova**. Ogni pastello ha anche un numero, così si distingue senza guardare il colore. Si può toccare un posto della fila per cambiarlo, e **Cancella** toglie l'ultimo pastello. Una fila già provata non si può rimandare.
@@ -32,14 +32,14 @@ Ognuno per sé. Lo schermo nasconde una fila di 4 pastelli e nessuno sa quali so
 5. Chi trova il codice vede quanti tentativi ha usato e se è stato il primo. Poi aspetta gli altri guardando la TV.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-telefono-trovato.png" width="230" alt="Il telefono di chi ha trovato il codice: Trovato per primo!">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-telefono-trovato.png" width="230" alt="Il telefono di chi ha trovato il codice: Trovato per primo!">
    </p>
 
 6. Il turno finisce quando tutti hanno trovato il codice o finito i tentativi, quando scade il tempo, o quando il master lo ferma. La TV svela il codice e la fila migliore di ognuno, con i punti. Poi il master sceglie **Nuovo codice** oppure **Fine partita**.
 
    <p align="center">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-tv-fine-turno.png" width="560" alt="La TV a fine turno: il codice svelato, i tentativi e la fila migliore di ognuno">
-     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/codice-telefono-fine-turno.png" width="230" alt="Il telefono a fine turno di chi non l'ha trovato">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-tv-fine-turno.png" width="560" alt="La TV a fine turno: il codice svelato, i tentativi e la fila migliore di ognuno">
+     <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/codice-telefono-fine-turno.png" width="230" alt="Il telefono a fine turno di chi non l'ha trovato">
    </p>
 
 ## Come funziona: TV e telefoni

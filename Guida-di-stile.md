@@ -1,6 +1,6 @@
 # Guida di stile
 
-Le regole per far sembrare ogni schermata parte dello stesso prodotto. Valgono per la console, l'ingresso, le sale d'attesa e l'app Android; i giochi le ereditano dai token comuni. Il mondo visivo completo (materiali, colori, componenti dei giochi) è in [`DESIGN.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/DESIGN.md).
+Le regole per far sembrare ogni schermata parte dello stesso prodotto. Valgono per la console, l'ingresso, le sale d'attesa e l'app Android; i giochi le ereditano dai token comuni. Il mondo visivo completo (materiali, colori, componenti dei giochi) è in [`DESIGN.md`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/DESIGN.md).
 
 Lo stile di riferimento, e quello con cui il gioco si presenta, è **Kraft**: cartone sotto, cartoncini crema sopra, titoli su nastro Dymo, titoli tondi in Fredoka e testo in Nunito, timbri rossi. Quaderno ed Enigmistica si scelgono dalla console e seguono le stesse regole di spazio, gerarchia e voce.
 
@@ -8,7 +8,7 @@ Kraft è scritto in ogni pagina (`<html lang="it" data-style="kraft">`), così n
 
 ## 1. Spazi
 
-Una scala sola, a passi di 4. Sono i token `--s1`…`--s8` in [`public/css/tokens.css`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/public/css/tokens.css); nell'app Android gli stessi valori in `dp`.
+Una scala sola, a passi di 4. Sono i token `--s1`…`--s8` in [`public/css/tokens.css`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/public/css/tokens.css); nell'app Android gli stessi valori in `dp`.
 
 | Token | Valore | Dove si usa |
 | --- | --- | --- |
@@ -53,11 +53,11 @@ Una schermata ha **una** cosa principale. Si riconosce perché è l'unica con qu
 
 - **Prima la scelta, poi il resto.** Nella console i giochi sono la prima cosa; indirizzi, vittorie e aspetto stanno dopo (a lato, su schermi larghi).
 - **Elenchi densi, dettagli a richiesta.** Una scheda di gioco mostra disegno, titolo, una riga e, sul tagliando in fondo, quanto impegna. La spiegazione compare solo quando la si sceglie. Il numero di giocatori si scrive solo se c'è un limite («Da 3 in su»).
-- **Un colore per scaffale.** Parole blu, Occhio e memoria verde, Al volante nero, In coppia prugna: sul titolo dello scaffale, dietro il disegno e sui bottoni di «Cambia gioco». I colori sono in [`public/css/shelves.css`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/public/css/shelves.css); Enigmistica usa solo i suoi neri e blu, con una trama di stampa.
+- **Un colore per scaffale.** Parole blu, Occhio e memoria verde, Al volante nero, In coppia prugna: sul titolo dello scaffale, dietro il disegno e sui bottoni di «Cambia gioco». I colori sono in [`public/css/shelves.css`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/public/css/shelves.css); Enigmistica usa solo i suoi neri e blu, con una trama di stampa.
 - **Quello che non si può fare è spento, e dice perché.** Un gioco che non si può giocare in tanti quanti siete perde il colore e non si tocca; il motivo resta leggibile: «Siete in 5: serve un numero pari.»
 - **Scegliere e confermare sono due gesti.** Toccare una scheda la sceglie; il comando che fa partire qualcosa per tutti sta nella barra in basso e dice cosa succede («Gioca a Anagrammi», «Passa a Anagrammi»).
-- **Ogni gioco ha un disegno.** Figure piene su griglia 64, senza contorno, in quattro tinte: bianco, giallo per il dettaglio che racconta il gioco, la tinta chiara dello scaffale e il colore di fondo per i ritagli. Sono in [`public/js/kit/art.js`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/public/js/kit/art.js); un gioco nuovo ne aggiunge uno.
-- **L'impegno è una faccia.** Sempre la stessa persona, che si scalda: ride, suda, prende fuoco. Accanto c'è sempre la scritta. È in [`public/js/kit/shelves.js`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.19.1/public/js/kit/shelves.js).
+- **Ogni gioco ha un disegno.** Figure piene su griglia 64, senza contorno, in quattro tinte: bianco, giallo per il dettaglio che racconta il gioco, la tinta chiara dello scaffale e il colore di fondo per i ritagli. Sono in [`public/js/kit/art.js`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/public/js/kit/art.js); un gioco nuovo ne aggiunge uno.
+- **L'impegno è una faccia.** Sempre la stessa persona, che si scalda: ride, suda, prende fuoco. Accanto c'è sempre la scritta. È in [`public/js/kit/shelves.js`](https://github.com/Pruzzo/giochi-da-salotto/blob/v1.20.0/public/js/kit/shelves.js).
 - **Ombre solo per ciò che è appoggiato.** Un cartoncino sul cartone ha un'ombra corta e calda; quello scelto si solleva e si inclina di mezzo grado. Bottoni, righe e barre restano piatti.
 - **Un solo movimento per schermata**, e deve voler dire qualcosa: il timbro che si stampa, la scheda che si apre. Con `prefers-reduced-motion` sparisce.
 - **Bersagli tattili da 48px in su**, il comando principale da 56.

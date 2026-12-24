@@ -9,8 +9,8 @@ Apri la **console** (`game.local:3000/console`; nell'app Android è già aperta)
 I giochi stanno in quattro scaffali, ognuno col suo colore: **Parole**, **Occhio e memoria**, **Al volante** e **In coppia**. In fondo a ogni scheda una faccia dice quanto impegna: **Al volo**, **Serve attenzione** o **Teste fumanti**. I più leggeri stanno per primi.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/console.png" width="230" alt="La console: l'elenco dei giochi">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/console-acceso.png" width="230" alt="La console con un gioco acceso">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/console.png" width="230" alt="La console: l'elenco dei giochi">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/console-acceso.png" width="230" alt="La console con un gioco acceso">
 </p>
 
 Per cambiare gioco tocca un altro gioco e conferma con **Passa a…**: chi è dentro ci arriva da solo. Per chiudere senza cambiare, **Chiudi la partita**.
@@ -18,8 +18,8 @@ Per cambiare gioco tocca un altro gioco e conferma con **Passa a…**: chi è de
 Con una partita aperta la console sa quanti siete. Un gioco che non si può giocare in tanti quanti siete resta spento, e la scheda dice perché: *Siete in 3: serve un numero pari*. Si riaccende da solo appena entra o esce qualcuno.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/console-spenti.png" width="230" alt="La console con tre giocatori dentro: i giochi in coppia sono spenti">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/telefono-cambia-gioco.png" width="230" alt="Cambia gioco sul telefono del master">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/console-spenti.png" width="230" alt="La console con tre giocatori dentro: i giochi in coppia sono spenti">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/telefono-cambia-gioco.png" width="230" alt="Cambia gioco sul telefono del master">
 </p>
 
 Il gioco si presenta in stile **Kraft**: cartone, cartoncini e timbri. Sotto **Aspetto**, nella console, si passa a **Quaderno** o **Enigmistica**: TV e telefoni cambiano subito, e la scelta resta anche spegnendo il server.
@@ -36,13 +36,13 @@ Non sapete a cosa giocare? Nella console tocca **Scegliete insieme**, in cima ag
 4. La TV svela il gioco e dopo 5 secondi ci arrivate tutti, con lo stesso nome e lo stesso master. Se due giochi finiscono pari, tra quelli decide la sorte.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/scelta-console.png" width="230" alt="Scegliete insieme, nella console">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/scelta-telefono-master.png" width="230" alt="Il telefono del master: la sua scelta e il comando per partire">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/scelta-telefono.png" width="230" alt="Il telefono di chi non ha ancora scelto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/scelta-console.png" width="230" alt="Scegliete insieme, nella console">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/scelta-telefono-master.png" width="230" alt="Il telefono del master: la sua scelta e il comando per partire">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/scelta-telefono.png" width="230" alt="Il telefono di chi non ha ancora scelto">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/scelta-tv-voti.png" width="420" alt="La TV con i voti in diretta">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/scelta-tv-esito.png" width="420" alt="La TV svela il gioco scelto">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/scelta-tv-voti.png" width="420" alt="La TV con i voti in diretta">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/scelta-tv-esito.png" width="420" alt="La TV svela il gioco scelto">
 </p>
 
 I giochi che non si possono fare in tanti quanti siete restano spenti anche qui. Se entra o esce qualcuno e un gioco si spegne, i suoi voti non contano più: tornano validi se si riaccende.
@@ -52,8 +52,8 @@ I giochi che non si possono fare in tanti quanti siete restano spenti anche qui.
 I giocatori **non devono installare niente**. La TV mostra il QR code: ognuno lo inquadra con la fotocamera, sceglie il ruolo, scrive il nome e tocca **Entra**.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/telefono-ingresso.png" width="230" alt="L'ingresso dal telefono come giocatore">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/telefono-ingresso-admin.png" width="230" alt="L'ingresso come master">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/telefono-ingresso.png" width="230" alt="L'ingresso dal telefono come giocatore">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/telefono-ingresso-admin.png" width="230" alt="L'ingresso come master">
 </p>
 
 Uno di voi entra come **Master**: gioca come gli altri, e in più sceglie le impostazioni e fa partire i turni.
@@ -63,11 +63,11 @@ Uno di voi entra come **Master**: gioca come gli altri, e in più sceglie le imp
 Chi è entrato compare sulla TV e sui telefoni. Il master sceglie le impostazioni e, quando ci siete tutti, fa partire il primo turno. Dalla sala d'attesa può anche togliere chi è entrato per sbaglio (**Togli**).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-sala-admin.png" width="230" alt="La sala d'attesa vista dal master, con le impostazioni">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-telefono-sala.png" width="230" alt="La sala d'attesa vista da un giocatore">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/ncc-telefono-sala-admin.png" width="230" alt="La sala d'attesa vista dal master, con le impostazioni">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/ncc-telefono-sala.png" width="230" alt="La sala d'attesa vista da un giocatore">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.19.1/docs/img/ncc-tv-sala.png" width="560" alt="La TV con i giocatori entrati">
+  <img src="https://raw.githubusercontent.com/Pruzzo/giochi-da-salotto/v1.20.0/docs/img/ncc-tv-sala.png" width="560" alt="La TV con i giocatori entrati">
 </p>
 
 ## Le vittorie della serata
@@ -87,6 +87,7 @@ Parole:
 
 - [Nomi, cose e città](Nomi-cose-e-citta): la ruota sceglie la lettera, 5 parole a tempo, il master corregge. *Al volo.*
 - [L'impostore](L-impostore): una parola per tutti tranne uno, un indizio a testa e poi si vota. *Al volo.*
+- [Non dirlo!](Non-dirlo): due squadre, si spiega una parola senza dire le cinque vietate. *Al volo.*
 - [L'impiccato](L-impiccato): la stessa parola per tutti, ognuno col suo omino. *Al volo.*
 - [Anagrammi](Anagrammi): 8 lettere, più parole possibile; quella solo tua vale doppio. *Serve attenzione.*
 
